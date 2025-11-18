@@ -1,0 +1,115 @@
+## Supported Models
+
+- **LLaMA 7B** — Popular open-source LLM; converting to MLX allows on-device inference and memory efficiency.  
+- **LLaMA 13B** — Popular open-source LLM; converting to MLX allows on-device inference and memory efficiency.  
+- **LLaMA 30B** — Popular open-source LLM; converting to MLX allows on-device inference and memory efficiency.  
+- **LLaMA 65B** — Popular open-source LLM; converting to MLX allows on-device inference and memory efficiency.  
+- **LLaMA 2 7B** — Improved performance over LLaMA v1; quantization helps run on Apple devices.  
+- **LLaMA 2 13B** — Improved performance over LLaMA v1; quantization helps run on Apple devices.  
+- **LLaMA 2 70B** — Improved performance over LLaMA v1; quantization helps run on Apple devices.  
+- **LLaMA 3 8B** — Latest generation from Meta; converting ensures high-end models usable on devices.
+- **LLaMA 3 70B** — Latest generation from Meta; converting ensures high-end models usable on devices.  
+- **Mistral 7B** — Highly performant 7B model; quantization reduces memory footprint.  
+- **Mixtral 8x7B** — Mixture-of-experts architecture; converting to MLX lowers resource requirements.  
+- **Mistral Instruct 7B** — Instruction-tuned variant for chat; quantization aids on-device chat.  
+- **Qwen 1.5 4B** — Compact multilingual LLM; quantization suits mobile apps.  
+- **Qwen 1.5 7B** — Larger variant with strong reasoning; conversion reduces memory.  
+- **Qwen 1.5 14B** — High-quality open model; MLX quantization yields efficient inference.  
+- **Qwen-72B** — Massive model; conversion enables research on local hardware.  
+- **Qwen2 0.5B** — Tiny variant for edge devices; quantization further reduces size.
+- **Qwen2 1.8B** — Small but capable model; good for on-device inference.  
+- **Qwen2 7B** — Mainstream variant; conversion ensures compatibility with Apple silicon.  
+- **Qwen2 14B** — Larger variant; quantization helps manage memory.  
+- **Qwen2 72B** — Large-scale model; quantization necessary for local usage.  
+- **Phi-2** — Small LLM from Microsoft; quantization yields fast inference on-device.  
+- **Phi-3 3.8B** — Recent release with strong performance; conversion enables mobile use.  
+- **Phi-3 7B** — Larger variant; quantization reduces memory footprint.  
+- **Phi-3 14B** — High-performance variant; good candidate for efficient inference.  
+- **GPT-2 124M** — Classic decoder-only model; quantization makes it suitable for local inference.  
+- **GPT-2 355M** — Classic decoder-only model; quantization makes it suitable for local inference.
+- **GPT-2 774M** — Classic decoder-only model; quantization makes it suitable for local inference.  
+- **GPT-2 1.5B** — Classic decoder-only model; quantization makes it suitable for local inference.  
+- **GPT-Neo 1.3B** — Open LLM similar to GPT-3; conversion aids memory savings.  
+- **GPT-Neo 2.7B** — Larger variant; quantization ensures efficient use.  
+- **GPT-J 6B** — Widely-used open model; quantization reduces runtime resources.  
+- **GPT-NeoX 20B** — Large-scale open model; conversion to MLX would enable Apple-silicon inference.  
+- **Dolly 2.0 12B** — Instruction-tuned model by Databricks; conversion helps on-device chat.  
+- **Pythia 70M** — Open-source LLM family; quantization good for research and deployment.  
+- **Pythia 160M** — Open-source LLM family; quantization good for research and deployment.
+- **Pythia 410M** — Open-source LLM family; quantization good for research and deployment.  
+- **Pythia 1.4B** — Open-source LLM family; quantization good for research and deployment.  
+- **Pythia 2.8B** — Open-source LLM family; quantization good for research and deployment.  
+- **Pythia 6.9B** — Open-source LLM family; quantization good for research and deployment.  
+- **Pythia 12B** — Open-source LLM family; quantization good for research and deployment.  
+- **T5 Small** — Encoder-decoder model for text-to-text tasks; conversion enables efficient translation and summarization.  
+- **T5 Base** — Standard variant; quantization reduces resources.  
+- **T5 Large** — Larger variant; MLX conversion allows local use.  
+- **T5 3B** — Very large variant; quantization necessary for device-level use.  
+- **T5 11B** — Huge model; conversion would push boundaries of MLX capabilities.
+- **Flan-T5 Small** — Instruction-tuned small model; good for on-device tasks.  
+- **Flan-T5 Base** — Instruction-tuned base variant; quantization reduces memory.  
+- **Flan-T5 Large** — Large variant for better performance; convert for efficiency.  
+- **Flan-T5 XL** — XL variant; quantization needed for memory management.  
+- **Flan-T5 XXL** — Largest variant; conversion would be ambitious but beneficial.  
+- **BERT Base** — Encoder-only model widely used for embeddings; quantization speeds up inference.  
+- **BERT Large** — Larger variant; conversion saves memory for bigger tasks.  
+- **RoBERTa Base** — Improved BERT variant; quantization ideal for edge devices.  
+- **RoBERTa Large** — High-performing variant; conversion enables local inference.  
+- **DistilBERT** — Smaller distilled BERT; quantization makes it extremely lightweight.
+- **DeBERTa Base** — Improved BERT variant; conversion yields efficient embeddings.  
+- **DeBERTa Large** — Large variant; quantization helps on-device tasks.  
+- **DeBERTa-v3 Small** — New variant from Microsoft; small and efficient; quantization further reduces size.  
+- **DeBERTa-v3 Base** — Base variant; conversion for efficient tasks.  
+- **DeBERTa-v3 Large** — Large variant; quantization reduces memory footprint.  
+- **DistilGPT-2** — Distilled GPT-2; conversion yields super-fast on-device text generation.  
+- **OPT 125M** — Meta's open model family; quantization enables efficient inference across sizes.  
+- **OPT 350M** — Meta's open model family; quantization enables efficient inference across sizes.  
+- **OPT 1.3B** — Meta's open model family; quantization enables efficient inference across sizes.
+- **OPT 2.7B** — Meta's open model family; quantization enables efficient inference across sizes.  
+- **OPT 6.7B** — Meta's open model family; quantization enables efficient inference across sizes.  
+- **OPT 13B** — Meta's open model family; quantization enables efficient inference across sizes.  
+- **OPT 30B** — Meta's open model family; quantization enables efficient inference across sizes.  
+- **OPT 66B** — Meta's open model family; quantization enables efficient inference across sizes.  
+- **OPT 175B** — Meta's open model family; quantization enables efficient inference across sizes.  
+- **T0 Small** — Instruction-tuned model; conversion for low-resource instruction-following tasks.  
+- **T0 Base** — Base variant; quantization reduces memory.  
+- **T0 Large** — Large variant; conversion enables local inference for general tasks.
+- **T0 3B** — 3-billion-parameter model; quantization necessary for device use.  
+- **T0 11B** — Large variant; converting pushes MLX to handle bigger models.  
+- **mBART Large** — Multilingual encoder-decoder model; conversion enables translation tasks on-device.  
+- **mT5 Small** — Small multilingual T5; quantization enhances efficiency.  
+- **mT5 Base** — Base variant; conversion yields efficient translation.  
+- **mT5 Large** — Large variant; quantization reduces memory footprint.  
+- **mT5 XL** — XL variant; conversion beneficial for multilingual tasks.  
+- **CodeLlama 7B** — LLM for code generation; conversion allows local coding assistance.  
+- **CodeLlama 13B** — Larger code model; quantization reduces memory usage.  
+- **CodeLlama 34B** — Huge variant; converting pushes MLX to handle bigger models.  
+- **StarCoder** — Open-source code LLM; quantization enables offline use.
+- **WizardCoder 15B** — Instruction-tuned code LLM; conversion aids memory management.  
+- **Vicuna 7B** — Chat assistant fine-tuned from LLaMA; quantization enables local chat.  
+- **Vicuna 13B** — Larger variant; conversion reduces memory.  
+- **ChatGLM 6B** — Chinese-English bilingual model; conversion for on-device use.  
+- **ChatGLM2 6B** — Improved variant; quantization yields better efficiency.  
+- **Baichuan 7B** — Chinese-focused model; conversion beneficial for local inference.  
+- **Baichuan 13B** — Large variant; quantization helps memory management.  
+- **Bloom 560M** — Multilingual open LLM; conversion makes it accessible on devices.  
+- **Bloom 1.1B** — Small variant; quantization yields efficiency.  
+- **Bloom 3B** — Larger variant; conversion needed for memory savings.  
+- **Bloom 7B** — High-performance variant; quantization essential for local use.
+- **Bloom 7B1** — Alternate variant; convert for improved efficiency.  
+- **BloomZ 7B1** — Instruction-tuned; quantization reduces size for interactive tasks.  
+- **Falcon 1B** — Open LLM from TII; conversion yields lightweight inference.  
+- **Falcon 7B** — Popular 7B model; quantization for device-level usage.  
+- **Falcon 40B** — Large variant; conversion explores MLX capacity.  
+- **MPT 7B** — MosaicML's model; quantization helps on-device inference.  
+- **MPT 30B** — Large variant; conversion pushes memory boundaries.  
+- **RWKV 14B** — Novel architecture (RWKV); quantization for efficient deployment.  
+- **Persimmon 2.8B** — Combining transformer and RWKV features; conversion reduces memory.  
+- **OpenELM 3B** — Open-source model from Apple; quantization ensures device compatibility.
+- **Fuyu 8B** — Vision-language model; converting to MLX would enable on-device multimodal tasks.  
+- **Jan-v2-VL-High** — Vision-language model; 8-bit quantization necessary for Apple devices.  
+- **Whisper Base** — ASR model from OpenAI; conversion reduces size for offline transcription.  
+- **Whisper Small** — Small variant; quantization yields low-latency speech recognition.  
+- **Whisper Medium** — Medium variant; conversion reduces memory footprint.  
+- **Stable Diffusion 1.5** — Text-to-image model; quantization enables local image generation.  
+- **Stable Diffusion 2.1** — Improved version; quantization needed for memory savings.
